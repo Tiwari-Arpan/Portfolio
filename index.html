@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arpan Tiwari | Portfolio</title>
+  <meta name="description" content="Backend Developer · Spring Boot Engineer · Cloud Enthusiast" />
+  <meta property="og:title" content="Arpan Tiwari - Portfolio" />
+  <meta property="og:description" content="Backend Developer · Spring Boot Engineer · Cloud Enthusiast" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="vscode-container">
+    <!-- Title Bar -->
+    <div class="titlebar">
+      <div class="titlebar-left">
+        <div class="window-controls">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+      </div>
+      <div class="titlebar-center">
+        <i class="fa-solid fa-code"></i>&nbsp; arpan-tiwari : portfolio
+      </div>
+      <div class="titlebar-right"></div>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+      <!-- Activity Bar -->
+      <div class="activity-bar">
+        <div class="activity-icon active" data-tooltip="Explorer" onclick="toggleSidebar()">
+          <i class="fa-regular fa-copy"></i>
+        </div>
+        <div class="activity-icon" data-tooltip="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="activity-icon" data-tooltip="Source Control">
+          <i class="fa-solid fa-code-branch"></i>
+        </div>
+        <div class="activity-icon" data-tooltip="Extensions">
+          <i class="fa-solid fa-puzzle-piece"></i>
+        </div>
+        <div class="activity-bottom">
+          <div class="activity-icon" data-tooltip="GitHub" onclick="window.open('https://github.com/Tiwari-Arpan','_blank')">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <div class="activity-icon" data-tooltip="Settings">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">PORTFOLIO</div>
+        <div class="file-tree">
+          <div class="file-item active" data-tab="home" onclick="switchTab('home')">
+            <i class="fa-brands fa-react file-icon icon-react"></i>
+            <span>home.tsx</span>
+          </div>
+          <div class="file-item" data-tab="about" onclick="switchTab('about')">
+            <i class="fa-brands fa-html5 file-icon icon-html"></i>
+            <span>about.html</span>
+          </div>
+          <div class="file-item" data-tab="projects" onclick="switchTab('projects')">
+            <i class="fa-brands fa-js file-icon icon-js"></i>
+            <span>projects.js</span>
+          </div>
+          <div class="file-item" data-tab="skills" onclick="switchTab('skills')">
+            <i class="fa-brands fa-js file-icon icon-json"></i>
+            <span>skills.json</span>
+          </div>
+          <div class="file-item" data-tab="experience" onclick="switchTab('experience')">
+            <i class="fa-brands fa-java file-icon icon-java"></i>
+            <span>experience.java</span>
+          </div>
+          <div class="file-item" data-tab="contact" onclick="switchTab('contact')">
+            <i class="fa-brands fa-css3-alt file-icon icon-css"></i>
+            <span>contact.css</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Editor Area -->
+      <div class="editor-area">
+        <!-- Tabs -->
+        <div class="tabs-bar">
+          <div class="tab active" data-tab="home" onclick="switchTab('home')">
+            <i class="fa-brands fa-react file-icon icon-react"></i>
+            <span>home.tsx</span>
+            <span class="tab-close">&times;</span>
+          </div>
+        </div>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb" id="breadcrumb">
+          <span>arpan-tiwari</span> <i class="fa-solid fa-chevron-right"></i>
+          <span>src</span> <i class="fa-solid fa-chevron-right"></i>
+          <span id="breadcrumb-file">home.tsx</span>
+        </div>
+
+        <!-- Content Pages -->
+        <div class="editor-content">
+          <!-- HOME -->
+          <div class="page active" id="page-home">
+            <div class="line-numbers" id="lines-home"></div>
+            <div class="page-content">
+              <p class="code-comment">// hello world !! Welcome to my portfolio</p>
+              <div class="hero-section">
+                <h1 class="hero-name">
+                  <span class="name-line">Arpan</span>
+                  <span class="name-line gradient-text">Tiwari</span>
+                </h1>
+                <div class="hero-tags">
+                  <span class="tag"><span class="tag-dot green"></span>Backend Developer</span>
+                  <span class="tag"><span class="tag-dot blue"></span>Spring Boot</span>
+                  <span class="tag"><span class="tag-dot purple"></span>Cloud & DevOps</span>
+                  <span class="tag tag-highlight"><span class="tag-dot pink"></span>@ AKGEC</span>
+                </div>
+                <p class="typing-text" id="typing-text"></p>
+                <p class="hero-desc">
+                  I live at the crossroads of <strong>backend engineering</strong>, <strong class="accent-blue">cloud computing</strong>, and
+                  <strong class="accent-green">system design</strong>. I build systems that are genuinely <strong>robust and scalable</strong>.
+                </p>
+                <div class="hero-buttons">
+                  <button class="btn btn-primary" onclick="switchTab('projects')"><i class="fa-solid fa-folder-open"></i> Projects</button>
+                  <button class="btn btn-outline" onclick="switchTab('about')"><i class="fa-solid fa-user"></i> About Me</button>
+                  <button class="btn btn-outline" onclick="switchTab('contact')"><i class="fa-solid fa-envelope"></i> Contact</button>
+                </div>
+                <div class="hero-stats">
+                  <div class="stat">
+                    <span class="stat-number">12.6K+</span>
+                    <span class="stat-label">ORDERS PROCESSED</span>
+                  </div>
+                  <div class="stat">
+                    <span class="stat-number">₹6L+</span>
+                    <span class="stat-label">REVENUE GENERATED</span>
+                  </div>
+                  <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">CURIOSITY</span>
+                  </div>
+                  <div class="stat">
+                    <span class="stat-number"><i class="fa-solid fa-arrow-up"></i></span>
+                    <span class="stat-label">ALWAYS LEARNING</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ABOUT -->
+          <div class="page" id="page-about">
+            <div class="line-numbers" id="lines-about"></div>
+            <div class="page-content">
+              <p class="code-comment">&lt;!-- about.html - Arpan Tiwari --&gt;</p>
+              <h2 class="section-title">About Me</h2>
+              <p class="section-subtitle">// who I am · what I do · where I build</p>
+              <div class="about-card">
+                <p>Hi! I'm <strong>Arpan Tiwari</strong>, a backend developer passionate about building <strong>backend systems</strong>, <strong class="accent-blue">cloud infrastructure</strong>, and <strong class="accent-green">scalable APIs</strong>. I love building systems that are not just functional but genuinely <strong>robust and production-ready</strong>. Currently pursuing my <strong>B.Tech in CSE at AKGEC</strong> and a <strong>BS in Data Science from IIT Madras</strong>.</p>
+              </div>
+              <div class="focus-section">
+                <h3 class="focus-title">CURRENT FOCUS</h3>
+                <div class="focus-grid">
+                  <div class="focus-item"><span>🚀</span> Building production backend systems with Spring Boot</div>
+                  <div class="focus-item"><span>🤖</span> Deep interest in distributed systems & microservices</div>
+                  <div class="focus-item"><span>🔍</span> Exploring cloud-native patterns & DevOps pipelines</div>
+                  <div class="focus-item"><span>💬</span> Talk to me about Java, APIs, Cloud Computing</div>
+                  <div class="focus-item"><span>⚡</span> Building payment integrations & real-time systems</div>
+                  <div class="focus-item"><span>🌟</span> Always learning, always shipping</div>
+                </div>
+              </div>
+              <div class="education-section">
+                <h3 class="focus-title">EDUCATION</h3>
+                <div class="edu-card">
+                  <div class="edu-header">
+                    <h4>Ajay Kumar Garg Engineering College</h4>
+                    <span class="edu-date">Aug 2024 — Present</span>
+                  </div>
+                  <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+                  <p class="edu-location">Ghaziabad, UP</p>
+                </div>
+                <div class="edu-card">
+                  <div class="edu-header">
+                    <h4>Indian Institute of Technology, Madras</h4>
+                    <span class="edu-date">May 2024 — Present</span>
+                  </div>
+                  <p class="edu-degree">BS in Data Science and Applications (Online) — Diploma Level (in progress)</p>
+                  <p class="edu-location">Chennai, TN</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECTS -->
+          <div class="page" id="page-projects">
+            <div class="line-numbers" id="lines-projects"></div>
+            <div class="page-content">
+              <p class="code-comment">// projects.js : things I've built & shipped</p>
+              <h2 class="section-title">Projects</h2>
+              <p class="section-subtitle">const projects = [ ...shipped, ...building ]</p>
+              <div class="projects-grid">
+                <div class="project-card">
+                  <div class="project-icon">☕</div>
+                  <div class="project-tags-top">BACKEND · FINTECH · PRODUCTION</div>
+                  <div class="project-header">
+                    <h3>CampusCafe</h3>
+                    <a href="https://github.com/Tiwari-Arpan" target="_blank" class="project-link">GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  </div>
+                  <p class="project-subtitle">Campus Food Ordering Platform</p>
+                  <p class="project-desc">Production multi-tenant food ordering backend processing <strong>12,600+ orders</strong> and <strong>INR 6L+ revenue</strong>. Features multi-merchant Razorpay payment gateway with AES-256-GCM encryption, 3-tier RBAC, Firebase FCM push notifications, and real-time merchant dashboards.</p>
+                  <div class="project-tech">
+                    <span>Spring Boot</span><span>PostgreSQL</span><span>Razorpay</span><span>Firebase</span><span>Cloudinary</span>
+                  </div>
+                </div>
+                <div class="project-card">
+                  <div class="project-icon">📅</div>
+                  <div class="project-tags-top">BACKEND · REST API · DOCKER</div>
+                  <div class="project-header">
+                    <h3>EventManager</h3>
+                    <a href="https://github.com/Tiwari-Arpan" target="_blank" class="project-link">GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  </div>
+                  <p class="project-subtitle">Event Management REST API</p>
+                  <p class="project-desc">RESTful event management API with CRUD operations, Bean Validation and layered architecture. Secured with Spring Security + OAuth2 Resource Server. Integrated Spring Actuator for health monitoring. Containerized with Docker; backed by PostgreSQL with Spring Data JPA.</p>
+                  <div class="project-tech">
+                    <span>Spring Boot 3.3</span><span>Java 21</span><span>PostgreSQL</span><span>Docker</span><span>OAuth2</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SKILLS -->
+          <div class="page" id="page-skills">
+            <div class="line-numbers" id="lines-skills"></div>
+            <div class="page-content">
+              <p class="code-comment">// skills.json — tech stack & tools I actually use</p>
+              <h2 class="section-title">Skills</h2>
+              <p class="section-subtitle">{ "status": "always_learning", "passion": "immeasurable" }</p>
+              <div class="skills-grid">
+                <div class="skill-category">
+                  <h3>LANGUAGES</h3>
+                  <div class="skill-bar-item"><span>Java</span><div class="skill-bar"><div class="skill-fill" data-width="92" style="--bar-color: #f89820"></div></div><span class="skill-pct">92%</span></div>
+                  <div class="skill-bar-item"><span>Python</span><div class="skill-bar"><div class="skill-fill" data-width="75" style="--bar-color: #3776ab"></div></div><span class="skill-pct">75%</span></div>
+                  <div class="skill-bar-item"><span>SQL</span><div class="skill-bar"><div class="skill-fill" data-width="88" style="--bar-color: #00d4aa"></div></div><span class="skill-pct">88%</span></div>
+                  <div class="skill-bar-item"><span>HTML/CSS</span><div class="skill-bar"><div class="skill-fill" data-width="70" style="--bar-color: #e44d26"></div></div><span class="skill-pct">70%</span></div>
+                </div>
+                <div class="skill-category">
+                  <h3>BACKEND & FRAMEWORKS</h3>
+                  <div class="skill-bar-item"><span>Spring Boot</span><div class="skill-bar"><div class="skill-fill" data-width="90" style="--bar-color: #6db33f"></div></div><span class="skill-pct">90%</span></div>
+                  <div class="skill-bar-item"><span>Spring Security</span><div class="skill-bar"><div class="skill-fill" data-width="85" style="--bar-color: #6db33f"></div></div><span class="skill-pct">85%</span></div>
+                  <div class="skill-bar-item"><span>REST APIs</span><div class="skill-bar"><div class="skill-fill" data-width="92" style="--bar-color: #61dafb"></div></div><span class="skill-pct">92%</span></div>
+                  <div class="skill-bar-item"><span>Hibernate/JPA</span><div class="skill-bar"><div class="skill-fill" data-width="82" style="--bar-color: #59666c"></div></div><span class="skill-pct">82%</span></div>
+                </div>
+                <div class="skill-category">
+                  <h3>DATABASES</h3>
+                  <div class="skill-bar-item"><span>PostgreSQL</span><div class="skill-bar"><div class="skill-fill" data-width="88" style="--bar-color: #336791"></div></div><span class="skill-pct">88%</span></div>
+                  <div class="skill-bar-item"><span>MySQL</span><div class="skill-bar"><div class="skill-fill" data-width="80" style="--bar-color: #4479a1"></div></div><span class="skill-pct">80%</span></div>
+                  <div class="skill-bar-item"><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" data-width="65" style="--bar-color: #47a248"></div></div><span class="skill-pct">65%</span></div>
+                </div>
+                <div class="skill-category">
+                  <h3>CLOUD & DEVOPS</h3>
+                  <div class="skill-bar-item"><span>AWS (EC2, S3, RDS)</span><div class="skill-bar"><div class="skill-fill" data-width="75" style="--bar-color: #ff9900"></div></div><span class="skill-pct">75%</span></div>
+                  <div class="skill-bar-item"><span>Docker</span><div class="skill-bar"><div class="skill-fill" data-width="78" style="--bar-color: #2496ed"></div></div><span class="skill-pct">78%</span></div>
+                  <div class="skill-bar-item"><span>GitHub Actions</span><div class="skill-bar"><div class="skill-fill" data-width="72" style="--bar-color: #2088ff"></div></div><span class="skill-pct">72%</span></div>
+                  <div class="skill-bar-item"><span>Firebase</span><div class="skill-bar"><div class="skill-fill" data-width="80" style="--bar-color: #ffca28"></div></div><span class="skill-pct">80%</span></div>
+                </div>
+              </div>
+              <div class="concepts-section">
+                <h3>CONCEPTS & PRACTICES</h3>
+                <div class="concept-tags">
+                  <span>DSA</span><span>Microservices</span><span>RBAC</span><span>JWT</span><span>OAuth 2.0</span>
+                  <span>Webhooks</span><span>CRON Jobs</span><span>AES Encryption</span><span>Multi-Tenancy</span>
+                  <span>Agile</span><span>JUnit</span><span>CI/CD</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EXPERIENCE -->
+          <div class="page" id="page-experience">
+            <div class="line-numbers" id="lines-experience"></div>
+            <div class="page-content">
+              <p class="code-comment">// experience.java - professional journey</p>
+              <h2 class="section-title">Experience</h2>
+              <p class="section-subtitle">interface Career extends Timeline {}</p>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot active-dot"></div>
+                  <div class="timeline-date">Nov 2025 — Present</div>
+                  <h3 class="timeline-role">Backend Developer</h3>
+                  <p class="timeline-company">@ Cloud Computing Cell — AKGEC</p>
+                  <p class="timeline-desc">Collaborate as Backend Developer, building Spring Boot services for internal tools, following Git branching workflows with pull requests and code reviews on GitHub and deploying to shared staging environments.</p>
+                  <p class="timeline-desc">Co-organized <strong>Nimbus</strong> — a technical workshop for <strong>180+ first-year students</strong> covering Web Dev, n8n automation, Cloud Computing and AWS fundamentals.</p>
+                  <p class="timeline-desc">Led the doubt-solving team during hands-on sessions, providing 1-on-1 debugging assistance.</p>
+                  <div class="timeline-tech">
+                    <span>Spring Boot</span><span>Java</span><span>Git</span><span>AWS</span><span>Docker</span><span>GitHub Actions</span>
+                  </div>
+                </div>
+              </div>
+              <div class="extracurricular-section">
+                <h3 class="focus-title">EXTRACURRICULAR & LEADERSHIP</h3>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Aug 2024 — July 2025</div>
+                    <h3 class="timeline-role">Deputy Head</h3>
+                    <p class="timeline-company">@ Shah Maat (Chess Club), IIT Madras BS</p>
+                    <p class="timeline-desc">Organized a 3-day inter-college chess tournament (Blitz, Rapid, 960, Women's) and coordinated a guest session with a Grandmaster — driving record attendance.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 — Present</div>
+                    <h3 class="timeline-role">Member</h3>
+                    <p class="timeline-company">@ 64 Squares Chess Club, AKGEC</p>
+                    <p class="timeline-desc">Co-organized inter-departmental chess tournaments, coordinating fixtures, timekeeping and fair-play enforcement.</p>
+                  </div>
+                </div>
+                <div class="interests-row">
+                  <strong>Interests:</strong> <span class="interest-tag">📸 Photography</span> <span class="interest-tag">♟️ Chess</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACT -->
+          <div class="page" id="page-contact">
+            <div class="line-numbers" id="lines-contact"></div>
+            <div class="page-content">
+              <p class="code-comment">/* contact.css — let's connect */</p>
+              <h2 class="section-title">Contact</h2>
+              <p class="section-subtitle">.reach-me { display: flex; gap: everywhere; }</p>
+              <div class="contact-grid">
+                <a href="mailto:atisgreat2020@gmail.com" class="contact-card">
+                  <i class="fa-solid fa-envelope"></i>
+                  <h4>Email</h4>
+                  <p>atisgreat2020@gmail.com</p>
+                </a>
+                <a href="https://linkedin.com/in/tiwariarpan" target="_blank" class="contact-card">
+                  <i class="fa-brands fa-linkedin"></i>
+                  <h4>LinkedIn</h4>
+                  <p>linkedin.com/in/tiwariarpan</p>
+                </a>
+                <a href="https://github.com/Tiwari-Arpan" target="_blank" class="contact-card">
+                  <i class="fa-brands fa-github"></i>
+                  <h4>GitHub</h4>
+                  <p>github.com/Tiwari-Arpan</p>
+                </a>
+                <div class="contact-card">
+                  <i class="fa-solid fa-phone"></i>
+                  <h4>Phone</h4>
+                  <p>+91-6393865177</p>
+                </div>
+                <div class="contact-card">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <h4>Location</h4>
+                  <p>Ghaziabad, UP, India</p>
+                </div>
+              </div>
+              <div class="contact-form-section">
+                <h3 class="focus-title">SEND A MESSAGE</h3>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>Name</label>
+                      <input type="text" placeholder="Your name" required />
+                    </div>
+                    <div class="form-group">
+                      <label>Email</label>
+                      <input type="email" placeholder="you@email.com" required />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="What's on your mind?" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status Bar -->
+    <div class="statusbar">
+      <div class="statusbar-left">
+        <span class="status-item"><i class="fa-solid fa-code-branch"></i> main</span>
+        <span class="status-item"><i class="fa-solid fa-circle-check"></i> 0</span>
+        <span class="status-item"><i class="fa-solid fa-triangle-exclamation"></i> 0</span>
+      </div>
+      <div class="statusbar-right">
+        <span class="status-item" id="status-lang">TypeScript React</span>
+        <span class="status-item">UTF-8</span>
+        <span class="status-item">Prettier</span>
+        <span class="status-item"><span class="status-dot"></span> Arpan's Portfolio</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
